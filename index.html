@@ -11,7 +11,13 @@
     .app { width: min(720px, 100%); }
     .brand { font-size: 13px; font-weight: 800; letter-spacing: .15em; color: #41976e; margin-bottom: 12px; }
     h1 { margin: 0; font-size: clamp(32px, 7vw, 54px); letter-spacing: -.06em; }
-    .sub { color: #71827a; line-height: 1.6; margin: 14px 0 26px; }
+    .sub { color: #71827a; line-height: 1.6; margin: 14px 0 14px; }
+    .how { background: #eef8f2; border: 1px solid #d3ecdd; border-radius: 14px; padding: 14px 16px; margin: 0 0 22px; color: #3d5a4b; font-size: 14px; }
+    .how p { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; line-height: 1.5; }
+    .how b { flex: none; width: 22px; height: 22px; border-radius: 50%; background: #baf0d5; color: #173027; display: grid; place-items: center; font-size: 12px; }
+    kbd.winkey { display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; padding: 3px 8px; }
+    .how small { display: block; color: #84968c; margin-top: 4px; }
+    kbd { background: white; border: 1px solid #c9dfd2; border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; font: 700 12px Arial, sans-serif; color: #173027; white-space: nowrap; }
     .box { background: white; border: 1px solid #dce7e0; border-radius: 22px; padding: 12px; box-shadow: 0 15px 40px #1730270d; }
     .drop { min-height: 280px; border: 2px dashed #a8d9be; border-radius: 15px; background: #f3fcf7; display: grid; place-items: center; text-align: center; cursor: pointer; transition: .2s; overflow: hidden; }
     .drop:hover, .drop.over { background: #e7f8ee; border-color: #46ad7b; }
@@ -37,6 +43,11 @@
     <div class="brand">QR FINDER</div>
     <h1>QR 코드가 어디로<br>연결되는지 확인하세요.</h1>
     <p class="sub">캡처 이미지를 복사한 뒤 이 화면에서 <b>Ctrl + V</b>만 누르세요. 바로 분석합니다.</p>
+    <div class="how">
+      <p><b>1</b><span><kbd class="winkey" aria-label="Windows 키"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="1" y="1" width="6.5" height="6.5" fill="#2b8fd6"/><rect x="8.5" y="1" width="6.5" height="6.5" fill="#2b8fd6"/><rect x="1" y="8.5" width="6.5" height="6.5" fill="#2b8fd6"/><rect x="8.5" y="8.5" width="6.5" height="6.5" fill="#2b8fd6"/></svg></kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> 를 누르고 QR 코드 부분을 드래그하세요.</span></p>
+      <p><b>2</b><span>이 화면으로 돌아와 <kbd>Ctrl</kbd> + <kbd>V</kbd> 를 누르면 끝!</span></p>
+      <small>Mac은 <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>4</kbd> 로 캡처한 뒤 <kbd>Cmd</kbd> + <kbd>V</kbd></small>
+    </div>
     <section class="box">
       <div class="drop" id="drop" tabindex="0" role="button" aria-label="QR 이미지 붙여넣기 또는 선택">
         <div id="placeholder"><div class="icon">⌘+</div><strong>화면에서 Ctrl + V</strong><small>복사한 캡처가 자동으로 붙고 분석됩니다</small></div>
